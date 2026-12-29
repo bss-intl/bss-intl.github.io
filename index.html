@@ -71,15 +71,15 @@ body.on-home .foot{border-top:0}
 .home .wrap{display:grid;gap:28px}
 .hero h1{font-size:clamp(34px,7vw,56px);line-height:1.05}
 .hero p{margin-top:16px;font-size:16px;color:var(--sub);max-width:30em}
-.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .card{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:28px;min-height:168px;padding:18px;border-radius:24px;background:#fff;box-shadow:0 8px 24px rgba(14,40,44,.03);color:var(--ink);text-decoration:none;transition:transform .15s}
 .card:active{transform:scale(.98)}
 .card b{display:block;font:600 22px/1.15 Outfit,"Pretendard Variable",sans-serif}
 .card span{display:block;margin-top:6px;font-size:14px;line-height:1.45;color:var(--sub)}
-.card .go{display:flex;align-items:center;justify-content:space-between;font-size:13px;font-weight:600;color:#21B5B5}
-.card .go svg{flex:none}
+.card .go{display:flex;justify-content:flex-end;font-size:0}  /* 글자는 화면에서 숨기고 스크린리더용으로만 남김 */
+.card .go svg{flex:none;width:36px;height:36px;padding:9px;box-sizing:border-box;border-radius:50%;background:#E8F8F8;color:#21B5B5}
 .card.act{background:#10CFC9;color:#131313}
-.card.act span{color:rgba(19,19,19,.72)}.card.act .go{color:#131313}
+.card.act span{color:rgba(19,19,19,.72)}.card.act .go svg{background:rgba(255,255,255,.6);color:#21B5B5}
 .homenote{font-size:13px;color:var(--mute)}
 @media(min-width:900px){
   .home .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:start;gap:64px}
@@ -95,8 +95,8 @@ body.on-home .foot{border-top:0}
     </div>
         <div>
       <nav class="cards" aria-label="Choose a section">
-        <a class="card" href="#piece"><div><b>PIECE</b><span>Our platform and CES showcase</span></div><div class="go">Read now<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></a>
-        <a class="card" href="#about"><div><b>About BSS</b><span>Who we are and what we&rsquo;ve built</span></div><div class="go">Read now<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></a>
+        <a class="card" href="#piece"><div><b>PIECE</b><span>Our platform and<br>CES showcase</span></div><div class="go">Read now<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></a>
+        <a class="card" href="#about"><div><b>About BSS</b><span>Who we are and<br>what we&rsquo;ve built</span></div><div class="go">Read now<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></a>
         <a class="card act" href="#deck"><div><b>Company deck</b><span>Get it in your inbox</span></div><div class="go">Get the deck<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></a>
         <a class="card act" href="#meeting"><div><b>Book a meeting</b><span>Talk with our team</span></div><div class="go">Book now<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></a>
       </nav>
@@ -155,14 +155,14 @@ body.on-home .foot{border-top:0}
 <style>
 .about{padding:28px 0 calc(var(--mh) - 40px)}
 .about .head{padding:8px 4px 24px}
-.about .stack{display:grid;gap:8px}
+.about .stack{display:grid;gap:10px}
 .about section.box{padding:26px 20px;border:0;border-radius:28px;background:#fff;box-shadow:0 8px 24px rgba(14,40,44,.03)}
 .about section.box .lead{margin-top:14px}
 .about .more{display:inline-flex;align-items:center;gap:6px;min-height:44px;margin-top:20px;font-weight:600;color:var(--ink);text-decoration:none}
-.tiles{margin-top:20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.tiles{margin-top:20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .tile{display:flex;flex-direction:column;gap:14px;padding:14px 12px;border-radius:18px;background:#F3FAF9;font-size:14px;line-height:1.45}
 .tile svg{color:var(--teal2)}
-.about .cta,.pc .cta{background:var(--ink);color:#fff}
+.about .cta,.pc .cta{margin-top:0;background:var(--ink);color:#fff}
 .about .cta h2,.pc .cta h2{color:#fff}.about .cta p,.pc .cta p{color:#C9CED2}
 .about .cta .btn,.pc .cta .btn{background:#10CFC9;color:#131313}
 .about .cta .btn.ghost,.pc .cta .btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.4)}
@@ -252,7 +252,7 @@ body.on-home .foot{border-top:0}
 <!-- ============ PIECE ============ -->
 <style>
 .pc{padding:0 0 64px}
-.stats{margin-top:20px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.stats{margin-top:20px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .stats.four{grid-template-columns:repeat(2,minmax(0,1fr))}
 .stats div{padding:14px 12px;border-radius:16px;background:var(--soft)}
 .stats b{display:block;font:600 clamp(26px,6vw,32px)/1 Outfit,sans-serif}
@@ -282,10 +282,10 @@ body.on-home .foot{border-top:0}
 .pc-hero .foot-row{display:flex;justify-content:space-between;align-items:center;color:#fff;font-weight:500}
 .pc-hero .foot-row img{height:28px;width:auto}
 @media(min-width:720px){.pc-hero{min-height:min(78svh,740px);padding:64px 0 0}.pc-hero::after{background-image:url("assets/ice.jpg");background-position:center 50%}.pc-hero::before{background:linear-gradient(to bottom,#ECFBFC 0%,rgba(236,251,252,.9) 42%,rgba(236,251,252,0) 64%)}}
-.pc .stack{display:grid;gap:8px;margin-top:20px}
+.pc .stack{display:grid;gap:10px;margin-top:20px}
 .pc section.box{padding:26px 20px;border:0;border-radius:28px;background:#fff;box-shadow:0 8px 24px rgba(14,40,44,.03)}
 .pc section.box h2{margin-top:10px;font-size:clamp(28px,6vw,40px)}
-.pc .two{display:grid;gap:8px}
+.pc .two{display:grid;gap:10px}
 .ph{display:block;width:min(100%,300px);height:auto;margin:20px auto 4px}
 .cap{margin-top:14px;font-size:15px;color:var(--sub)}
 .cap b{display:block;color:var(--ink)}
@@ -584,8 +584,8 @@ function setMode(m) {
 }
 addEventListener("hashchange", show);
 $("meetAlt").href = CONFIG.meetingUrl;
-// 휴대폰·PC: 미팅 버튼을 누르면 구글 예약 페이지로 바로 이동(같은 탭). 부스 패드만 페이지 안 임베드를 써서 자동 초기화를 유지
-if (!isPad && CONFIG.meetingUrl) {
+// 미팅 버튼을 누르면 구글 예약 페이지로 바로 이동(같은 탭). 부스 패드도 동일 — 예약 화면에서 남은 입력은 부스 직원이 처음 화면으로 돌려놓는다
+if (CONFIG.meetingUrl) {
   document.querySelectorAll('a[href="#meeting"]').forEach(el => el.href = CONFIG.meetingUrl);
   if (location.hash === "#meeting") location.replace(CONFIG.meetingUrl);
 }
