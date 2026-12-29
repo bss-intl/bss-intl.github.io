@@ -1,12 +1,699 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Buysell Standards</title>
-  <meta http-equiv="refresh" content="0; url=https://www.buysellstandards.com">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buysell Standards</title>
+<meta name="claude:search" content="Mobile and tablet landing page for Buysell Standards, an asset tokenization company, used at its CES booth and for English-speaking visitors. Visitors read About BSS and PIECE pages, or leave contact details to receive the company deck or request a meeting. Light, minimal layout with black buttons and a teal accent.">
+<meta name="description" content="Buysell Standards — The Standard for Security Token.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/outfit@5.0.13/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{color-scheme:light;--bg:#fff;--soft:#F4F6F6;--line:#E2E5E8;--ink:#131313;--sub:#4A5359;--mute:#6B7378;--teal:#21B5B5;--teal2:#21B5B5;--mint:#10CFC9}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:56px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Pretendard Variable",Pretendard,system-ui,-apple-system,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;font-weight:600;line-height:1.12;color:var(--ink)}
+.en{font-family:Outfit,"Pretendard Variable",system-ui,sans-serif}
+p{margin:0}
+a{color:var(--teal)}
+button{font:inherit;color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.read{max-width:760px;margin:0 auto;padding:0 16px}
+/* 카드는 화면 끝에서 16px, 배경에 놓인 요소는 20px */
+.top .wrap,.foot .wrap,.pc-hero .read,.form .read,.done .read{padding:0 20px}
+.home .hero{padding-inline:4px}
+.eyebrow{font-size:13px;font-weight:700;color:var(--teal)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 24px;border-radius:999px;border:0;background:#10CFC9;color:#131313;font-size:16px;font-weight:600;text-decoration:none;cursor:pointer}
+.btn.ghost{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1px #C9CED2}
+.btn:focus-visible,.card:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,.back:focus-visible{outline:2px solid var(--teal2);outline-offset:3px}
+.chk{display:inline-block;margin-left:6px;padding:1px 7px;border-radius:6px;background:#FFF1C2;color:#7A5A00;font:600 12px/1.6 "Pretendard Variable",sans-serif;vertical-align:middle}
+[hidden]{display:none!important}
+.js-rv .rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.js-rv .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
 </head>
-<body style="font-family: sans-serif; padding: 40px;">
-  <p>Redirecting to <a href="https://www.buysellstandards.com">buysellstandards.com</a></p>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid transparent}
+.top.scrolled{border-bottom-color:var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:48px}
+.top img{height:26px;width:auto;display:block}
+.back{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 4px;border:0;background:none;font-size:15px;font-weight:600;color:var(--ink);text-decoration:none;cursor:pointer}
+</style>
+<div class="sky" aria-hidden="true"></div>
+<div class="mtn" aria-hidden="true"></div>
+<header class="top" id="top">
+  <div class="wrap">
+    <a href="#" aria-label="Buysell Standards home"><img src="assets/bss-logo.png" alt="Buysell Standards"></a>
+  </div>
+</header>
+
+<!-- ============ HOME ============ -->
+<style>
+:root{--mh:42svh;--mint:#CCEFEF}
+@media(min-width:900px){:root{--mh:55svh}}
+.sky,.mtn{position:fixed;left:0;right:0;bottom:0;pointer-events:none;display:none}
+body.scene .sky,body.scene .mtn,body.sky-only .sky{display:block}
+.sky{top:0;z-index:-2;background:linear-gradient(to bottom,#F3FCFD 0%,#F3FCFD 18%,var(--mint) calc(100% - var(--mh)))}
+.mtn{height:var(--mh);z-index:-1;background:linear-gradient(to bottom,var(--mint) 0%,rgba(204,239,239,.85) 16%,rgba(204,239,239,.45) 26%,rgba(204,239,239,0) 38%),url("assets/mountain-900.jpg") center top / cover no-repeat}
+.home{position:relative;min-height:calc(100svh - 48px);padding:24px 0 calc(var(--mh) - 60px)}
+@media(min-width:900px){
+  .home{padding-top:56px;padding-bottom:calc(var(--mh) - 120px)}
+  .mtn{background:linear-gradient(to bottom,var(--mint) 0%,rgba(204,239,239,.85) 18%,rgba(204,239,239,.45) 28%,rgba(204,239,239,0) 40%),url("assets/mountain.jpg") center 19% / 130% auto no-repeat}
+}
+body.scene .foot{display:none}
+body.scene .top{background:rgba(243,252,253,.9)}
+body.scene .top.scrolled{border-bottom-color:transparent}
+body.on-home .foot{border-top:0}
+.home .wrap{display:grid;gap:28px}
+.hero h1{font-size:clamp(34px,7vw,56px);line-height:1.05}
+.hero p{margin-top:16px;font-size:16px;color:var(--sub);max-width:30em}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.card{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:28px;min-height:168px;padding:18px;border-radius:24px;background:#fff;box-shadow:0 8px 24px rgba(14,40,44,.03);color:var(--ink);text-decoration:none;transition:transform .15s}
+.card:active{transform:scale(.98)}
+.card b{display:block;font:600 22px/1.15 Outfit,"Pretendard Variable",sans-serif}
+.card span{display:block;margin-top:6px;font-size:14px;line-height:1.45;color:var(--sub)}
+.card .go{display:flex;align-items:center;justify-content:space-between;font-size:13px;font-weight:600;color:#21B5B5}
+.card .go svg{flex:none}
+.card.act{background:#10CFC9;color:#131313}
+.card.act span{color:rgba(19,19,19,.72)}.card.act .go{color:#131313}
+.homenote{font-size:13px;color:var(--mute)}
+@media(min-width:900px){
+  .home .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:start;gap:64px}
+  .card{min-height:168px;padding:22px}
+  .card b{font-size:26px}
+}
+</style>
+<main id="v-home" class="home view">
+  <div class="wrap">
+    <div class="hero">
+      <h1 class="en">The Standard for<br>Security Token</h1>
+      <p>Bridging Public and Private Markets Through Security Tokens</p>
+    </div>
+        <div>
+      <nav class="cards" aria-label="Choose a section">
+        <a class="card" href="#piece"><div><b>PIECE</b><span>Our platform and CES showcase</span></div><div class="go">Read now<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></a>
+        <a class="card" href="#about"><div><b>About BSS</b><span>Who we are and what we&rsquo;ve built</span></div><div class="go">Read now<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></a>
+        <a class="card act" href="#deck"><div><b>Company deck</b><span>Get it in your inbox</span></div><div class="go">Get the deck<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></a>
+        <a class="card act" href="#meeting"><div><b>Book a meeting</b><span>Talk with our team</span></div><div class="go">Book now<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></a>
+      </nav>
+    </div>
+  </div>
+</main>
+
+<!-- ============ ABOUT ============ -->
+<style>
+.page{padding:32px 0 64px}
+.page section{padding:40px 0;border-top:1px solid var(--line)}
+.page section:first-of-type{border-top:0;padding-top:8px}
+.page h1{font-size:clamp(34px,7vw,48px);line-height:1.05}
+.page h2{font-size:clamp(28px,5.5vw,36px)}
+.page h2 small{display:block;margin-top:6px;font-size:.62em;font-weight:600;color:var(--teal2)}
+.lead{margin-top:16px;font-size:18px;line-height:1.55;color:var(--ink)}
+.body{margin-top:12px;color:var(--sub)}
+.sub{margin-top:28px;font-size:15px;font-weight:700}
+.list{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:2px}
+.list li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.5}
+.list li:last-child{border-bottom:1px solid var(--line)}
+.list svg{flex:none;margin-top:2px;color:var(--teal2)}
+.tl{position:relative;margin-top:16px;padding-left:24px;display:grid;gap:16px}
+.tl::before{content:"";position:absolute;left:5px;top:8px;bottom:8px;width:1px;background:#A9DEDA}
+.tl div{position:relative}
+.tl div::before{content:"";position:absolute;left:-24px;top:6px;width:11px;height:11px;border-radius:50%;background:var(--teal2)}
+.tl b{display:block;font-size:16px;font-weight:600}
+.tl span{display:block;font-size:14px;color:var(--sub)}
+.tl div.hollow::before{background:#fff;box-shadow:inset 0 0 0 2px var(--teal2)}
+.page h1 .hs{display:block;margin-top:6px;font-size:.5em;color:var(--teal2)}
+.steps3{margin-top:14px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.steps3 span{padding:8px 16px;border-radius:999px;box-shadow:inset 0 0 0 1px #C9CED2;font-size:14px;font-weight:600}
+.steps3 span.on{box-shadow:inset 0 0 0 1.5px var(--teal2);color:var(--teal)}
+.steps3 i{color:var(--teal2);font-style:normal}
+.big{margin-top:32px}
+.big b{display:block;font:600 44px/1 Outfit,sans-serif;color:var(--teal2)}
+.big p{margin-top:10px;font-size:18px;font-weight:600;line-height:1.45}
+.flow{margin-top:16px;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,.8fr);align-items:center;gap:14px}
+.flow ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.flow li{padding:10px 14px;border-radius:12px;background:var(--soft);font-size:14px}
+.flow .to{color:var(--teal2)}
+.flow .st{padding:18px 12px;border-radius:16px;box-shadow:inset 0 0 0 1.5px var(--teal2);text-align:center;font-weight:700;color:var(--teal);line-height:1.25}
+.hubs{margin-top:18px;position:relative;display:flex;justify-content:space-between}
+.hubs::before{content:"";position:absolute;left:6px;right:6px;top:6px;height:1px;background:#A9DEDA}
+.hubs div{position:relative;display:flex;flex-direction:column;align-items:center;gap:8px;font-size:15px;font-weight:600}
+.hubs div:first-child{align-items:flex-start}.hubs div:last-child{align-items:flex-end}
+.hubs div::before{content:"";width:13px;height:13px;border-radius:50%;background:var(--teal2)}
+.contact{margin-top:16px;display:grid;grid-template-columns:96px minmax(0,1fr);row-gap:12px;font-size:15px}
+.contact dt{color:var(--mute)}.contact dd{margin:0}
+.cta{margin-top:8px;padding:26px 20px;border-radius:24px;background:var(--soft)}
+.cta h2{font-size:26px}
+.cta p{margin-top:8px;color:var(--sub)}
+.cta .row{margin-top:20px;display:flex;flex-wrap:wrap;gap:10px}
+.cta .btn{flex:1 1 200px}
+</style>
+<style>
+.about{padding:28px 0 calc(var(--mh) - 40px)}
+.about .head{padding:8px 4px 24px}
+.about .stack{display:grid;gap:8px}
+.about section.box{padding:26px 20px;border:0;border-radius:28px;background:#fff;box-shadow:0 8px 24px rgba(14,40,44,.03)}
+.about section.box .lead{margin-top:14px}
+.about .more{display:inline-flex;align-items:center;gap:6px;min-height:44px;margin-top:20px;font-weight:600;color:var(--ink);text-decoration:none}
+.tiles{margin-top:20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.tile{display:flex;flex-direction:column;gap:14px;padding:14px 12px;border-radius:18px;background:#F3FAF9;font-size:14px;line-height:1.45}
+.tile svg{color:var(--teal2)}
+.about .cta,.pc .cta{background:var(--ink);color:#fff}
+.about .cta h2,.pc .cta h2{color:#fff}.about .cta p,.pc .cta p{color:#C9CED2}
+.about .cta .btn,.pc .cta .btn{background:#10CFC9;color:#131313}
+.about .cta .btn.ghost,.pc .cta .btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.4)}
+@media(min-width:700px){.tiles{grid-template-columns:repeat(3,minmax(0,1fr))}.about section.box,.cta{padding:36px}}
+</style>
+<main id="v-about" class="page about view" hidden>
+  <div class="read">
+    <div class="head rv">
+      <div class="eyebrow">About BSS</div>
+      <h1 class="en" style="margin-top:10px">BUILDING<small class="hs">the Standard</small></h1>
+    </div>
+    <div class="stack">
+      <section class="box rv">
+        <h2 class="en" style="font-size:24px">An asset tokenization company</h2>
+        <p class="body" style="margin-top:14px">Buysell Standards is an asset tokenization company that transforms high-barrier assets into fractional investment products.</p>
+        <p class="sub">Multi-Asset, one framework</p>
+        <p class="body">Starting with its platform &lsquo;PIECE&rsquo;, the company has built an unrivaled &lsquo;Multi-Asset&rsquo; capability to structure diverse assets&mdash;from rare physical goods to intellectual property (IP), vessels, and fine art&mdash;under a single unified framework.</p>
+        <p class="body">In step with the implementation of the Security Token Offering (STO) regulatory framework in <span style="color:var(--teal2)">2027</span>, we are setting a new standard for Asian financial markets beyond Korea, backed by proven technology and industry-leading references.</p>
+      </section>
+
+      <section class="box rv">
+        <h2 class="en">PIECE<small>for Everyone</small></h2>
+        <p class="lead" style="font-weight:600">Assets once held by the few</p>
+        <p class="body">The best assets have always belonged to a privileged few&mdash;well-crafted physical goods, enduring items, and treasures that hold value over time. We set out to divide them piece by piece, launching PIECE as a fractional investment platform for tangible assets.</p>
+        <p class="sub">Structuring, from months to weeks</p>
+        <div class="bars"><div><span>Months-long</span><i></i></div><div class="on"><span>4&ndash;6 weeks</span><i></i></div></div>
+        <dl class="kv"><dt>Backed by</dt><dd>600,000 asset data points &middot; PLP engine</dd><dt>Anchored on</dt><dd>PIECENET mainnet &middot; ISO 27001</dd></dl>
+        <p class="sub">The market responded</p>
+        <div class="stats">
+          <div><b><em>1</em> min</b><span>sell-outs</span></div>
+          <div><b>500<em>%</em></b><span>average subscription rate</span></div>
+          <div><b>220<em>x</em></b><span>growth in six months</span></div>
+        </div>
+      </section>
+
+      <section class="box rv">
+        <h2 class="en">AHEAD<small>of Markets</small></h2>
+        <p class="lead">Before the market even had a name, we were already at the table.</p>
+        <p class="sub">Our roles</p>
+        <div class="tl">
+          <div><b>Inaugural Chair Company</b><span>KORFIN&rsquo;s STO Council</span></div>
+          <div><b>Member</b><span>FSC&rsquo;s STO Advisory Body</span></div>
+          <div><b>Lead issuer</b><span>KDX Consortium for KRX&rsquo;s preliminary OTC license</span></div>
+          <div class="hollow"><b>Named to the FSC&rsquo;s K-FINTECH 30</b></div>
+        </div>
+      </section>
+
+      <section class="box rv">
+        <h2 class="en">BEYOND<small>all Borders</small></h2>
+        <p class="lead">One unified language across global markets.</p>
+        <p class="sub">Many asset classes, one standard</p>
+        <div class="flow">
+          <ul><li>IP royalties</li><li>K-contents</li><li>Maritime vessels</li><li>Others</li></ul>
+          <svg class="to" width="28" height="16" viewBox="0 0 28 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M0 8h25M19 2l6 6-6 6"/></svg>
+          <div class="st">Security<br>Tokens</div>
+        </div>
+        <p class="sub">Bridging key markets</p>
+        <p class="body" style="margin-top:2px">with the Presidential Economic Delegation</p>
+        <div class="hubs"><div>Hong Kong</div><div>Vietnam</div><div>Singapore</div></div>
+      </section>
+
+      <section class="box rv">
+        <h2 class="en">Proven Leadership</h2>
+        <div class="tiles" id="leaders"></div>
+      </section>
+
+      <section class="box rv">
+        <h2 class="en">Contact</h2>
+        <dl class="contact">
+          <dt>Seoul</dt><dd>5F, O2 Tower, 83 Uisadang-daero, Yeongdeungpo-gu, Seoul, Republic of Korea</dd>
+          <dt>Singapore</dt><dd>38 Beach Road #17-12 Beach Tower, Singapore</dd>
+          <dt>Tel</dt><dd>+82 2 6737 8282</dd>
+          <dt>Email</dt><dd>contact@buysellstandards.com</dd>
+          <dt>Web</dt><dd><a href="https://www.buysellstandards.com">www.buysellstandards.com</a><br><a href="https://www.piece.run">www.piece.run</a><br><a href="https://www.bsfx.asia">www.bsfx.asia</a></dd>
+        </dl>
+      </section>
+
+      <div class="cta rv">
+        <h2 class="en">Want to know more?</h2>
+        <p>Get our company deck or book a meeting with our team.</p>
+        <div class="row"><a class="btn" href="#deck">Get the company deck</a><a class="btn ghost" href="#meeting">Book a meeting</a></div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- ============ PIECE ============ -->
+<style>
+.pc{padding:0 0 64px}
+.stats{margin-top:20px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.stats.four{grid-template-columns:repeat(2,minmax(0,1fr))}
+.stats div{padding:14px 12px;border-radius:16px;background:var(--soft)}
+.stats b{display:block;font:600 clamp(26px,6vw,32px)/1 Outfit,sans-serif}
+.stats b em{font-style:normal;color:var(--teal2)}
+.stats span{display:block;margin-top:8px;font-size:13px;line-height:1.4;color:var(--sub)}
+.bars{margin-top:14px;display:grid;gap:10px}
+.bars div{display:grid;grid-template-columns:112px minmax(0,1fr);align-items:center;gap:12px;font-size:14px}
+.bars i{display:block;height:8px;border-radius:4px;background:#E2E5E8}
+.bars .on{color:var(--teal);font-weight:700}.bars .on i{width:24%;background:var(--teal2)}
+.kv{margin-top:14px;display:grid;grid-template-columns:110px minmax(0,1fr);row-gap:8px;font-size:15px}
+.kv dt{color:var(--mute)}.kv dd{margin:0}
+.steps{margin-top:18px}
+.steps>div{display:flex;gap:16px;padding:14px 0;border-top:1px solid var(--line)}
+.steps>div:last-child{padding-bottom:0}
+.steps .n{flex:none;width:40px;height:40px;border-radius:10px;background:#E6FBFA;color:var(--teal);font-size:14px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.steps .h{display:block;font-size:17px;font-weight:700}
+.steps p{margin-top:2px;font-size:15px;color:var(--sub)}
+.steps p b{color:var(--ink)}
+@media(min-width:700px){.stats.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.pc-hero{position:relative;isolation:isolate;min-height:min(74svh,680px);display:flex;flex-direction:column;justify-content:space-between;padding:40px 0 0;overflow:hidden}
+.pc-hero::after{content:"";position:absolute;inset:0;z-index:-2;background:#E7FBFC url("assets/ice-800.jpg") center 62% / cover no-repeat;-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 70%,transparent 100%);mask-image:linear-gradient(to bottom,#000 0%,#000 70%,transparent 100%)}
+.pc-hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to bottom,#ECFBFC 0%,rgba(236,251,252,.85) 30%,rgba(236,251,252,0) 55%)}
+.pc-hero>*{position:relative}
+.pc-hero h1{margin-top:16px;font-size:clamp(44px,11vw,84px);line-height:1.02}
+.pc-hero h1 em,.ces-em{font-style:normal;color:var(--teal2)}
+.pc-hero .lead{max-width:30em;font-size:16px;color:#2C353A}
+.pc-hero .foot-row{display:flex;justify-content:space-between;align-items:center;color:#fff;font-weight:500}
+.pc-hero .foot-row img{height:28px;width:auto}
+@media(min-width:720px){.pc-hero{min-height:min(78svh,740px);padding:64px 0 0}.pc-hero::after{background-image:url("assets/ice.jpg");background-position:center 50%}.pc-hero::before{background:linear-gradient(to bottom,#ECFBFC 0%,rgba(236,251,252,.9) 42%,rgba(236,251,252,0) 64%)}}
+.pc .stack{display:grid;gap:8px;margin-top:20px}
+.pc section.box{padding:26px 20px;border:0;border-radius:28px;background:#fff;box-shadow:0 8px 24px rgba(14,40,44,.03)}
+.pc section.box h2{margin-top:10px;font-size:clamp(28px,6vw,40px)}
+.pc .two{display:grid;gap:8px}
+.ph{display:block;width:min(100%,300px);height:auto;margin:20px auto 4px}
+.cap{margin-top:14px;font-size:15px;color:var(--sub)}
+.cap b{display:block;color:var(--ink)}
+.try{margin-top:20px;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1fr);gap:20px;align-items:center;padding:16px;border-radius:24px;background:#F3FAF9}
+.try .ph{margin:0;width:100%}
+.try h3{margin-top:8px;font-size:20px;line-height:1.3}
+.qrbox{margin-top:16px;width:132px;padding:8px;border-radius:16px;background:#fff;box-shadow:0 0 0 1px #E2E5E8}
+.qr{display:block;width:100%;height:auto}
+.dot{margin-top:14px;display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--sub)}
+.dot::before{content:"";flex:none;width:9px;height:9px;margin-top:6px;border-radius:50%;background:var(--mint2,#10CFC9)}
+.try-btn{margin-top:16px;width:100%}
+@media(max-width:899px){.pad-only{display:none!important}.try .dot{margin-top:0}}
+.pc-sign{margin-top:28px;display:flex;justify-content:space-between;align-items:center;padding:0 4px}
+.pc-sign img{height:30px;width:auto}
+.pc-sign a{color:var(--mute);text-decoration:none;font-weight:500}
+@media(min-width:700px){.pc section.box{padding:36px}}
+@media(min-width:900px){.pc .two{grid-template-columns:repeat(2,minmax(0,1fr))}.qrbox{width:150px}}
+@media(max-width:420px){.try{grid-template-columns:minmax(0,1fr)}.try .ph{width:min(100%,240px);margin:0 auto}}
+</style>
+<main id="v-piece" class="pc view" hidden>
+  <div class="pc-hero">
+    <div class="read" style="width:100%">
+      <div class="eyebrow">REAL WORLD IP &middot; TOKENIZED</div>
+      <h1 class="en">Frozen assets.<br>Liquid in <em>PIECE</em>s</h1>
+      <p class="lead">Patents are the world&rsquo;s most valuable illiquid asset class. PIECE transforms them into tradable tokens <b>anyone can own, anywhere.</b></p>
+    </div>
+  </div>
+
+  <div class="read">
+    <div class="stack">
+      <section class="box rv">
+        <div class="eyebrow">WHY PIECE</div>
+        <h2 class="en">$1.2T of value, frozen</h2>
+        <p class="body" style="margin-top:14px">More than $1.2 trillion of patent capital sits locked behind paperwork and transactions that drag on for months. Inventors can&rsquo;t fund their next idea, and investors can&rsquo;t reach the asset class at all.</p>
+        <div class="stats four">
+          <div><b>$1.2<em>T+</em></b><span>Global patent value currently illiquid</span></div>
+          <div><b>190<em>+</em></b><span>Countries with 24/7 fractional access</span></div>
+          <div><b>&lt;60<em>s</em></b><span>Onchain settlement vs. 14-month legacy closing</span></div>
+          <div><b>98<em>%</em></b><span>Reduction in manual paperwork</span></div>
+        </div>
+      </section>
+
+      <section class="box rv">
+        <div class="eyebrow">THE FLOW</div>
+        <h2 class="en">Patent to portfolio, in five steps</h2>
+        <div class="steps" id="steps"></div>
+      </section>
+
+      <div class="two">
+        <section class="box rv">
+          <div class="eyebrow">THE PRODUCT</div>
+          <h2 class="en">From patent filing to onchain asset</h2>
+          <p class="body" style="margin-top:14px">Upload a patent and turn it into a priced, tradable digital asset&mdash;with automated valuation and streamlined digital structuring.</p>
+          <img class="ph" src="assets/phone-valuation.webp" alt="PIECE AI valuation screen" loading="lazy">
+          <p class="cap"><b>AI valuation engine.</b>Instant fair-value appraisal with confidence range, PIECE Score, plus tech strength and litigation risk signals from 14M+ comparables.</p>
+        </section>
+        <section class="box rv">
+          <div class="eyebrow">THE MARKET</div>
+          <h2 class="en">A borderless market for IP</h2>
+          <p class="body" style="margin-top:14px">Every token represents a fractional claim on verified IP&mdash;transparently priced, settled onchain, and accessible from day one.</p>
+          <img class="ph" src="assets/phone-market.webp" alt="PIECE patent IP exchange screen" loading="lazy">
+          <p class="cap"><b>The Patent IP Market.</b>Fractional IP tokens trading 24/7 with transparent, market-driven pricing and instant onchain settlement.</p>
+        </section>
+      </div>
+
+      <section class="box rv">
+        <div class="eyebrow">PRODUCT PREVIEW</div>
+        <h2 class="en">Try the flow.</h2>
+        <p class="body" style="margin-top:14px">Scan the code to experience how a single patent becomes a tradable digital asset&mdash;in just 90 seconds, right in your browser.</p>
+        <div class="try">
+          <img class="ph" src="assets/phone-demo.webp" alt="PIECE live demo start screen" loading="lazy">
+          <div>
+            <div class="eyebrow pad-only">SCAN TO EXPLORE</div>
+            <h3 class="pad-only">Walk through the flow on your phone</h3>
+            <div class="qrbox pad-only"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 29 29" class="qr" role="img" aria-label="QR code to the PIECE live demo"><path class="qrline" stroke="#131313" d="M0 0.5h7m1 0h3m1 0h1m1 0h1m1 0h1m1 0h1m3 0h7m-29 1h1m5 0h1m1 0h1m7 0h1m2 0h1m2 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m2 0h1m2 0h1m2 0h1m1 0h4m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m1 0h3m2 0h4m3 0h1m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m1 0h4m8 0h1m1 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m1 0h3m1 0h5m2 0h2m1 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-19 1h3m1 0h1m2 0h4m-18 1h1m2 0h1m2 0h1m1 0h3m1 0h5m3 0h3m1 0h2m-28 1h1m1 0h1m3 0h2m1 0h1m2 0h1m2 0h1m1 0h2m2 0h2m2 0h1m1 0h1m-29 1h1m5 0h1m5 0h1m2 0h2m2 0h4m2 0h1m1 0h1m-27 1h1m1 0h1m1 0h1m3 0h1m4 0h3m1 0h3m1 0h6m-27 1h2m2 0h3m1 0h1m2 0h6m2 0h1m1 0h1m2 0h1m-26 1h1m1 0h1m1 0h1m2 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h1m-27 1h2m1 0h3m2 0h1m2 0h1m1 0h1m2 0h2m1 0h1m1 0h2m4 0h1m-28 1h5m2 0h2m1 0h1m1 0h4m2 0h6m-25 1h2m2 0h1m1 0h3m1 0h1m1 0h1m2 0h1m1 0h1m1 0h2m6 0h1m-26 1h1m1 0h1m2 0h3m7 0h4m1 0h1m2 0h4m-29 1h1m2 0h4m1 0h5m1 0h3m4 0h1m1 0h1m1 0h4m-25 1h1m2 0h2m1 0h4m1 0h2m1 0h3m7 0h1m-29 1h1m1 0h1m1 0h1m1 0h2m2 0h1m1 0h3m1 0h2m1 0h10m-21 1h3m1 0h3m5 0h1m3 0h1m3 0h1m-29 1h7m3 0h4m4 0h1m1 0h1m1 0h1m1 0h3m-27 1h1m5 0h1m2 0h1m1 0h2m2 0h1m1 0h1m1 0h2m3 0h1m1 0h1m1 0h1m-29 1h1m1 0h3m1 0h1m3 0h1m4 0h4m1 0h6m2 0h1m-29 1h1m1 0h3m1 0h1m1 0h2m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h2m1 0h2m2 0h1m-29 1h1m1 0h3m1 0h1m6 0h3m5 0h1m1 0h2m3 0h1m-29 1h1m5 0h1m4 0h2m1 0h2m1 0h1m1 0h5m1 0h1m1 0h1m-28 1h7m3 0h2m2 0h3m1 0h3m3 0h1m2 0h1"/></svg>
+</div>
+            <p class="dot">90 seconds from patent to onchain asset</p>
+          </div>
+        </div>
+        <a class="btn try-btn" href="http://15.235.147.28/" rel="noopener">Open the live demo</a>
+      </section>
+
+      <div class="cta rv">
+        <h2 class="en">Want to know more?</h2>
+        <p>Get our company deck or book a meeting with our team.</p>
+        <div class="row"><a class="btn" href="#deck">Get the company deck</a><a class="btn ghost" href="#meeting">Book a meeting</a></div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- ============ FORM (deck / meeting) ============ -->
+<style>
+.form h1{font-size:clamp(32px,7vw,44px)}
+.form .intro{margin-top:12px;font-size:16px;color:var(--sub)}
+form{margin-top:28px;display:grid;gap:18px}
+.f{display:grid;gap:6px}
+.f label,.f legend{font-size:14px;font-weight:600}
+.f label i,.f legend i{font-style:normal;color:var(--teal)}
+.two{display:grid;gap:18px}
+input,select,textarea{width:100%;min-height:52px;padding:12px 16px;border:1px solid #C9CED2;border-radius:14px;background:#fff;color:var(--ink);font:16px/1.4 "Pretendard Variable",sans-serif;appearance:none}
+select{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%23131313' stroke-width='2'%3E%3Cpath d='M4 6l4 4 4-4'/%3E%3C/svg%3E") no-repeat right 16px center;padding-right:44px}
+textarea{min-height:104px;resize:vertical}
+input:focus,select:focus,textarea:focus{border-color:var(--ink)}
+.bad{border-color:#C62828}
+.err{font-size:13px;color:#C62828}
+fieldset{margin:0;padding:0;border:0}
+.opts{margin-top:6px;display:grid;gap:8px}
+.opt{display:flex;align-items:center;gap:12px;min-height:52px;padding:0 16px;border:1px solid #C9CED2;border-radius:14px;font-size:15px;cursor:pointer}
+.opt input{width:20px;min-height:0;height:20px;padding:0;border-radius:50%;flex:none;accent-color:var(--ink);appearance:auto}
+.opt:has(input:checked){border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.consent{display:flex;gap:12px;align-items:flex-start;font-size:14px;line-height:1.5;color:var(--sub);cursor:pointer}
+.consent input{width:20px;height:20px;min-height:0;padding:0;margin-top:1px;flex:none;accent-color:var(--ink);appearance:auto;border-radius:4px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.submit{width:100%;margin-top:4px}
+.submit[disabled]{opacity:.5;cursor:default}
+.formerr{padding:12px 16px;border-radius:12px;background:#FDECEC;color:#8E1B1B;font-size:14px}
+@media(min-width:700px){.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<main id="v-form" class="page form view" hidden>
+  <div class="read">
+    <div class="eyebrow" id="fEyebrow"></div>
+    <h1 class="en" id="fTitle" style="margin-top:10px"></h1>
+    <p class="intro" id="fIntro"></p>
+    <form id="lead" novalidate>
+      <div class="two">
+        <div class="f"><label for="name">Full name <i>*</i></label><input id="name" name="name" autocomplete="name" required></div>
+        <div class="f"><label for="email">Work email <i>*</i></label><input id="email" name="email" type="email" autocomplete="email" inputmode="email" required></div>
+      </div>
+      <div class="two">
+        <div class="f"><label for="company">Company <i>*</i></label><input id="company" name="company" autocomplete="organization" required></div>
+        <div class="f"><label for="title">Job title</label><input id="title" name="title" autocomplete="organization-title"></div>
+      </div>
+      <div class="two">
+        <div class="f"><label for="country">Country / region</label><select id="country" name="country" autocomplete="country-name"><option value="">Select one</option></select></div>
+        <div class="f"><label for="interest">I&rsquo;m interested in</label>
+          <select id="interest" name="interest">
+            <option value="">Select one</option>
+            <option>Asset tokenization</option>
+            <option>PIECE</option>
+            <option>Partnership</option>
+            <option>Investment</option>
+            <option>Other</option>
+          </select></div>
+      </div>
+      <div class="f" id="msgBox"><label for="message">Anything we should know?</label><textarea id="message" name="message" placeholder="Topics you&rsquo;d like to discuss"></textarea></div>
+      <div class="hp" aria-hidden="true"><label for="website">Website</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+      <label class="consent"><input type="checkbox" id="consent" name="consent" required><span>I agree that Buysell Standards may collect the details above to send me the company deck and follow up with me about it. My details will not be used for any other purpose, and I can ask for them to be deleted at any time at <a href="mailto:contact@buysellstandards.com">contact@buysellstandards.com</a>.</span></label>
+      <p class="formerr" id="formErr" hidden></p>
+      <button class="btn submit" type="submit" id="submitBtn"></button>
+    </form>
+  </div>
+</main>
+
+<!-- ============ MEETING (구글 캘린더 예약 페이지 임베드) ============ -->
+<style>
+.meet{padding:40px 0 48px}
+.meet h1{font-size:clamp(32px,7vw,44px)}
+.meet .read{padding:0 20px}
+.meet .intro{margin-top:12px;font-size:16px;color:var(--sub)}
+.meet .frame{margin-top:24px;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:#fff;box-shadow:0 8px 24px rgba(14,40,44,.03)}
+.meet iframe{display:block;width:100%;height:max(640px,calc(100svh - 230px));border:0}
+.meet .alt{margin-top:14px;font-size:14px;color:var(--sub)}
+.meet .alt a{color:var(--teal);font-weight:600}
+</style>
+<main id="v-meet" class="meet view" hidden>
+  <div class="read">
+    <p class="eyebrow">Book a meeting</p>
+    <h1 class="en">Pick a time</h1>
+    <p class="intro">Pick a time for a 30-minute online call with our team. You&rsquo;ll get a calendar invite with a Google Meet link.</p>
+  </div>
+  <div class="wrap">
+    <div class="frame"><iframe id="meetFrame" title="Book a meeting with Buysell Standards" loading="lazy"></iframe></div>
+    <p class="alt">Trouble loading? <a id="meetAlt" href="#" target="_blank" rel="noopener">Open the booking page</a></p>
+  </div>
+</main>
+
+<!-- ============ THANK YOU ============ -->
+<style>
+.done{padding:72px 0}
+.done .ic{width:64px;height:64px;border-radius:50%;background:#E6FBFA;color:var(--teal);display:flex;align-items:center;justify-content:center}
+.done h1{margin-top:24px;font-size:clamp(32px,7vw,44px)}
+.done p{margin-top:12px;font-size:16px;color:var(--sub)}
+.done .row{margin-top:28px;display:flex;flex-wrap:wrap;gap:10px}
+.done .row .btn{flex:1 1 200px}
+.done .pad{margin-top:20px;font-size:13px;color:var(--mute)}
+</style>
+<main id="v-done" class="done view" hidden>
+  <div class="read">
+    <div class="ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+    <h1 class="en" id="dTitle"></h1>
+    <p id="dText"></p>
+    <a class="btn" id="deckBtn" href="#" rel="noopener" style="margin-top:24px;width:100%" hidden>View the company deck</a>
+    <a class="btn" id="meetBtn" href="#" target="_blank" rel="noopener" style="margin-top:24px;width:100%" hidden>Pick a time</a>
+    <div class="row"><a class="btn ghost" href="#about">About BSS</a><a class="btn ghost" href="#piece">PIECE</a></div>
+    <p class="pad" id="padNote" hidden>This screen will reset in a few seconds.</p>
+  </div>
+</main>
+
+<style>
+.foot{padding:28px 0 40px;border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+</style>
+<footer class="foot"><div class="wrap"><span>&copy; Buysell Standards</span><a href="https://www.buysellstandards.com">www.buysellstandards.com</a></div></footer>
+
+<script>
+{
+/* ---------- 설정 ---------- */
+const CONFIG = {
+  endpoint: "",            // Apps Script 웹 앱 URL (배포 후 붙여 넣기). 비어 있으면 제출을 흉내만 냅니다.
+  deckUrl: "https://drive.google.com/file/d/1IcHwh1OaKkTOKsqe8T3DG0JPoa_A62XV/view",  // 공개용 회사소개 덱 PDF (드라이브, 원본 pptx에서 변환)
+  meetingUrl: "https://calendar.app.google/f6J63Pkr8WPgXJLEA",  // 미팅 예약 페이지 (official@ 구글 캘린더 약속 일정) — 새 탭용 링크
+  meetingEmbed: "https://calendar.google.com/calendar/appointments/schedules/AcZssZ2k31TDxBLNUKvGJlh7-9TiXffv11KJVPz8gCBnlZ1NKuJ7EYE0Gbsy-gd6TUJgGm-vrDZBahKV?gv=true",  // 같은 예약 페이지의 임베드 주소
+  padMeetIdleMs: 300000,   // 부스 패드: 예약 화면은 iframe 안 조작이 감지되지 않아 5분으로 길게
+  padIdleMs: 90000,        // 부스 패드: 이만큼 조작이 없으면 처음 화면으로
+  padDoneMs: 8000          // 부스 패드: 제출 완료 화면 유지 시간
+};
+
+const leaders = [
+  ["star","Selected as a K-FINTECH 30 Company by the FSC"],
+  ["check","Business Restructuring Approved by the SFC"],
+  ["bank","Founding Shareholder of the KDX OTC Exchange Consortium"],
+  ["user","Chair Company of the STO Council, Korea Fintech Industry Association"],
+  ["send","Accompanied the Presidential Economic Delegation"],
+  ["cup","Winner of the Best Innovation Award at The Asian Banker Global Retail Finance Awards"]
+];
+const icons = {
+  star:'<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/>',
+  check:'<circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.8 2.8L16.5 9.5"/>',
+  bank:'<path d="M3 21h18M5 21V10M9.5 21V10M14.5 21V10M19 21V10M2.5 10L12 4l9.5 6z"/>',
+  user:'<circle cx="12" cy="8" r="3.5"/><path d="M5 20c0-3.9 3.1-7 7-7s7 3.1 7 7"/>',
+  send:'<path d="M21 4L10.5 14.5M21 4l-6.5 17-4-6.5L4 10.5z"/>',
+  cup:'<path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H5v1.5A3 3 0 0 0 8 10.5M16 6h3v1.5a3 3 0 0 1-3 3M12 13v4M8.5 20h7"/>'
+};
+document.getElementById("leaders").innerHTML = leaders.map(([k,t]) =>
+  `<div class="tile"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${icons[k]}</svg><span>${t}</span></div>`).join("");
+
+const steps = [
+  ["Upload","Submit a patent PDF. AI extracts and verifies data against <b>USPTO, EPO, and WIPO</b> registries with 98% accuracy."],
+  ["Value","Receive a fair-value appraisal in <b>under 60 seconds,</b> benchmarked against 14M+ global patent comparables."],
+  ["Tokenize","Set fractional supply. The patent is structured onchain as <b>tradable security tokens</b>, backed by verified IP rights."],
+  ["Settle","Execute instant onchain settlement&mdash;closing transactions in seconds, <b>not 14 months</b>."],
+  ["Trade","List tokens on the <b>Patent IP Market</b> with transparent, 24/7 pricing across global markets."]
+];
+document.getElementById("steps").innerHTML = steps.map(([h,t],i) =>
+  `<div><span class="n">0${i+1}</span><div><b class="h">${h}</b><p>${t}</p></div></div>`).join("");
+
+/* ---------- 국가 선택 목록 ---------- */
+{
+  const codes = "AF AL DZ AD AO AG AR AM AU AT AZ BS BH BD BB BY BE BZ BJ BT BO BA BW BR BN BG BF BI CV KH CM CA CF TD CL CN CO KM CG CD CR CI HR CU CY CZ DK DJ DM DO EC EG SV GQ ER EE SZ ET FJ FI FR GA GM GE DE GH GR GD GT GN GW GY HT HN HK HU IS IN ID IR IQ IE IL IT JM JP JO KZ KE KI KW KG LA LV LB LS LR LY LI LT LU MO MG MW MY MV ML MT MH MR MU MX FM MD MC MN ME MA MZ MM NA NR NP NL NZ NI NE NG KP MK NO OM PK PW PS PA PG PY PE PH PL PT PR QA RO RU RW KN LC VC WS SM ST SA SN RS SC SL SG SK SI SB SO ZA KR SS ES LK SD SR SE CH SY TW TJ TZ TH TL TG TO TT TN TR TM TV UG UA AE GB US UY UZ VU VA VE VN YE ZM ZW".split(" ");
+  let dn = null;
+  try { dn = new Intl.DisplayNames(["en"], { type: "region" }); } catch (e) {}
+  const names = codes.map(c => (dn && dn.of(c)) || c).sort((a, b) => a.localeCompare(b, "en"));
+  const sel = document.getElementById("country");
+  sel.insertAdjacentHTML("beforeend", names.map(n => `<option>${n.replace(/&/g,"&amp;").replace(/</g,"&lt;")}</option>`).join("") + "<option>Other</option>");
+}
+
+/* ---------- 유입 경로 ---------- */
+const qs = new URLSearchParams(location.search);
+const src = (qs.get("src") || "direct").slice(0, 60);
+const isPad = /pad/i.test(src);
+
+/* ---------- 화면 전환 ---------- */
+const $ = id => document.getElementById(id);
+const views = { "": "v-home", about: "v-about", piece: "v-piece", deck: "v-form", meeting: "v-meet", done: "v-done" };
+const copy = {
+  deck:    { eyebrow:"Company deck", title:"Get our company deck", intro:"Leave your details to open our company deck.", btn:"Get the deck" },
+  meeting: { eyebrow:"Book a meeting", title:"Book a meeting", intro:"Tell us a little about yourself, then pick a time for a 30-minute online call.", btn:"Continue" }
+};
+let mode = "deck", lastType = "deck", doneTimer = null;
+
+function show() {
+  const h = location.hash.replace("#", "");
+  const key = views[h] ? h : "";
+  if (key === "done" && !$("dTitle").textContent) { location.hash = ""; return; }
+  document.querySelectorAll(".view").forEach(v => v.hidden = v.id !== views[key]);
+  document.body.classList.toggle("scene", key === "" || key === "about");
+  document.body.classList.toggle("sky-only", key === "piece");
+  if (key === "deck") setMode(key);
+  const fr = $("meetFrame");
+  if (key === "meeting") { if (!fr.src) fr.src = CONFIG.meetingEmbed; }
+  else if (fr.getAttribute("src")) fr.removeAttribute("src");   // 화면을 떠나면 비워서 다음 방문자에게 입력 내용이 남지 않게
+  clearTimeout(doneTimer);
+  if (key === "done" && isPad) doneTimer = setTimeout(() => { location.hash = ""; }, CONFIG.padDoneMs);
+  window.scrollTo(0, 0);
+}
+function setMode(m) {
+  mode = m;
+  const c = copy[m];
+  $("fEyebrow").textContent = c.eyebrow;
+  $("fTitle").textContent = c.title;
+  $("fIntro").innerHTML = c.intro;
+  $("submitBtn").textContent = c.btn;
+  const meet = m === "meeting";
+  $("msgBox").hidden = !meet;
+}
+addEventListener("hashchange", show);
+$("meetAlt").href = CONFIG.meetingUrl;
+// 휴대폰·PC: 미팅 버튼을 누르면 구글 예약 페이지로 바로 이동(같은 탭). 부스 패드만 페이지 안 임베드를 써서 자동 초기화를 유지
+if (!isPad && CONFIG.meetingUrl) {
+  document.querySelectorAll('a[href="#meeting"]').forEach(el => el.href = CONFIG.meetingUrl);
+  if (location.hash === "#meeting") location.replace(CONFIG.meetingUrl);
+}
+
+/* ---------- 제출 ---------- */
+const form = $("lead");
+const emailOk = v => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+
+function fieldError(el, msg) {
+  el.classList.add("bad");
+  el.setAttribute("aria-invalid", "true");
+  let e = el.parentElement.querySelector(".err");
+  if (!e) { e = document.createElement("span"); e.className = "err"; el.parentElement.appendChild(e); }
+  e.textContent = msg;
+}
+function clearErrors() {
+  form.querySelectorAll(".bad").forEach(el => { el.classList.remove("bad"); el.removeAttribute("aria-invalid"); });
+  form.querySelectorAll(".err").forEach(e => e.remove());
+  $("formErr").hidden = true;
+}
+form.addEventListener("input", e => {
+  if (e.target.classList.contains("bad")) {
+    e.target.classList.remove("bad");
+    e.target.parentElement.querySelector(".err")?.remove();
+  }
+});
+
+form.addEventListener("submit", async e => {
+  e.preventDefault();
+  clearErrors();
+  const d = Object.fromEntries(new FormData(form).entries());
+  let first = null;
+  const need = (id, ok, msg) => { if (!ok) { fieldError($(id), msg); first ??= $(id); } };
+  need("name", (d.name || "").trim().length > 1, "Please enter your name.");
+  need("email", emailOk((d.email || "").trim()), "Please enter a valid email.");
+  need("company", (d.company || "").trim().length > 0, "Please enter your company.");
+  if (!$("consent").checked) { $("formErr").textContent = "Please agree so we can respond to your request."; $("formErr").hidden = false; first ??= $("consent"); }
+  if (first) { first.focus(); return; }
+  if (d.website) return;                       // 스팸 봇
+
+  const payload = {
+    type: mode, name: d.name.trim(), email: d.email.trim(), company: d.company.trim(),
+    title: (d.title || "").trim(), country: (d.country || "").trim(), interest: d.interest || "",
+    when: mode === "meeting" ? "online" : "", message: mode === "meeting" ? (d.message || "").trim() : "",
+    consent: true, src, page: location.href.split("#")[0], ua: navigator.userAgent.slice(0, 200)
+  };
+
+  const btn = $("submitBtn");
+  btn.disabled = true; btn.textContent = "Sending…";
+  try {
+    if (CONFIG.endpoint) {
+      const r = await fetch(CONFIG.endpoint, { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(payload) });
+      const j = await r.json().catch(() => ({ ok: r.ok }));
+      if (!j.ok) throw new Error(j.error || "failed");
+    } else {
+      console.log("[preview] lead payload", payload);
+      await new Promise(r => setTimeout(r, 600));
+    }
+    lastType = mode;
+    const meet = mode === "meeting";
+    const showDeck = !meet && !isPad && !!CONFIG.deckUrl;
+    const showMeet = meet && !isPad && !!CONFIG.meetingUrl;
+    $("dTitle").textContent = meet ? (showMeet ? "Now pick a time" : "Thanks — we’ll be in touch") : (showDeck ? "Your deck is ready" : "Check your inbox");
+    $("dText").textContent = meet
+      ? (showMeet ? "Choose a time that works for you. You’ll get a calendar invite with a Google Meet link." : `We’ve sent a link to ${payload.email} so you can pick a time for an online call.`)
+      : showDeck
+        ? (CONFIG.endpoint ? `Open it below. We’ve also sent a copy to ${payload.email}.` : "Open it below.")
+        : `We’ve sent the company deck to ${payload.email}. If it doesn’t arrive in a few minutes, please check your spam folder.`;
+    $("deckBtn").hidden = !showDeck;
+    if (showDeck) $("deckBtn").href = CONFIG.deckUrl;
+    $("meetBtn").hidden = !showMeet;
+    if (showMeet) $("meetBtn").href = CONFIG.meetingUrl;
+    $("padNote").hidden = !isPad;
+    form.reset();
+    location.hash = "done";
+  } catch (err) {
+    $("formErr").textContent = "Something went wrong. Please try again, or email contact@buysellstandards.com.";
+    $("formErr").hidden = false;
+  } finally {
+    btn.disabled = false; btn.textContent = copy[mode].btn;
+  }
+});
+
+/* ---------- 부스 패드: 자리 비움 초기화 ---------- */
+if (isPad) {
+  let idle;
+  const reset = () => {
+    clearTimeout(idle);
+    const wait = location.hash === "#meeting" ? CONFIG.padMeetIdleMs : CONFIG.padIdleMs;
+    idle = setTimeout(() => { form.reset(); clearErrors(); location.hash = ""; show(); }, wait);
+  };
+  ["pointerdown", "keydown", "scroll", "input", "blur", "hashchange"].forEach(ev => addEventListener(ev, reset, { passive: true }));
+  reset();
+}
+
+/* ---------- 스크롤 등장 ---------- */
+if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  document.documentElement.classList.add("js-rv");
+  const rvObs = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add("in"); rvObs.unobserve(x.target); } }), { rootMargin: "0px 0px -8% 0px" });
+  document.querySelectorAll(".rv").forEach(el => rvObs.observe(el));
+}
+
+/* ---------- 헤더 그림자 ---------- */
+addEventListener("scroll", () => $("top").classList.toggle("scrolled", scrollY > 4), { passive: true });
+
+show();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>
