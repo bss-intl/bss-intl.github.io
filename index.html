@@ -256,7 +256,8 @@ body.on-home .foot{border-top:0}
 .pc{padding:0 0 64px}
 .stats{margin-top:20px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .stats.four{grid-template-columns:repeat(2,minmax(0,1fr))}
-.stats div{padding:14px 12px;border-radius:16px;background:var(--soft)}
+.stats div{padding:18px 16px;border-radius:16px;background:var(--soft)}
+@media(max-width:419px){.stats div{padding:16px 12px}.stats b{white-space:nowrap}}  /* 좁은 휴대폰에서 3칸 숫자 카드가 넘치지 않게 */
 .stats b{display:block;font:600 clamp(26px,6vw,32px)/1 Outfit,sans-serif}
 .stats b em{font-style:normal;color:var(--teal2)}
 .stats span{display:block;margin-top:8px;font-size:13px;line-height:1.4;color:var(--sub)}
