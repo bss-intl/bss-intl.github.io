@@ -66,8 +66,8 @@ body.scene .sky,body.scene .mtn,body.sky-only .sky{display:block}
   .mtn{background:linear-gradient(to bottom,var(--mint) 0%,rgba(204,239,239,.85) 18%,rgba(204,239,239,.45) 28%,rgba(204,239,239,0) 40%),url("assets/mountain.jpg") center 19% / 130% auto no-repeat}
 }
 body.scene .foot{display:none}
-body.scene .top{background:rgba(243,252,253,.9)}
-body.scene .top.scrolled{border-bottom-color:transparent}
+body.scene .top,body.sky-only .top{background:rgba(243,252,253,.9)}
+body.scene .top.scrolled,body.sky-only .top.scrolled{border-bottom-color:transparent}
 body.on-home .foot{border-top:0}
 .home .wrap{display:grid;gap:44px}
 .hero h1{font-size:clamp(34px,7vw,56px);line-height:1.05}
@@ -111,7 +111,7 @@ body.on-home .foot{border-top:0}
 .page{padding:32px 0 64px}
 .page section{padding:40px 0;border-top:1px solid var(--line)}
 .page section:first-of-type{border-top:0;padding-top:8px}
-.page h1{font-size:clamp(34px,7vw,48px);line-height:1.05}
+.page h1{font-size:clamp(40px,10vw,64px);line-height:1.04}  /* About·PIECE 헤드라인 크기 통일 */
 .page h2{font-size:clamp(28px,5.5vw,36px)}
 .page h2 small{display:block;margin-top:6px;font-size:.62em;font-weight:600;color:var(--teal2)}
 .lead{margin-top:16px;font-size:18px;line-height:1.55;color:var(--ink)}
@@ -275,16 +275,16 @@ body.on-home .foot{border-top:0}
 .steps p{margin-top:2px;font-size:15px;color:var(--sub)}
 .steps p b{color:var(--ink)}
 @media(min-width:700px){.stats.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
-.pc-hero{position:relative;isolation:isolate;min-height:min(74svh,680px);display:flex;flex-direction:column;justify-content:space-between;padding:40px 0 0;overflow:hidden}
-.pc-hero::after{content:"";position:absolute;inset:0;z-index:-2;background:#E7FBFC url("assets/ice-800.jpg") center 62% / cover no-repeat;-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 70%,transparent 100%);mask-image:linear-gradient(to bottom,#000 0%,#000 70%,transparent 100%)}
+.pc-hero{position:relative;isolation:isolate;min-height:calc(min(58svh,540px) - 4px);display:flex;flex-direction:column;justify-content:space-between;padding:36px 0 0;overflow:hidden}
+.pc-hero::after{content:"";position:absolute;inset:0;z-index:-2;background:#E7FBFC url("assets/ice-800.jpg") center 55% / cover no-repeat;-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 70%,transparent 100%);mask-image:linear-gradient(to bottom,#000 0%,#000 70%,transparent 100%)}
 .pc-hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to bottom,#ECFBFC 0%,rgba(236,251,252,.85) 30%,rgba(236,251,252,0) 55%)}
 .pc-hero>*{position:relative}
-.pc-hero h1{margin-top:16px;font-size:clamp(44px,11vw,84px);line-height:1.02}
+.pc-hero h1{margin-top:16px;font-size:clamp(40px,10vw,64px);line-height:1.04}
 .pc-hero h1 em,.ces-em{font-style:normal;color:var(--teal2)}
 .pc-hero .lead{max-width:30em;font-size:16px;color:#2C353A}
 .pc-hero .foot-row{display:flex;justify-content:space-between;align-items:center;color:#fff;font-weight:500}
 .pc-hero .foot-row img{height:28px;width:auto}
-@media(min-width:720px){.pc-hero{min-height:min(78svh,740px);padding:64px 0 0}.pc-hero::after{background-image:url("assets/ice.jpg");background-position:center 50%}.pc-hero::before{background:linear-gradient(to bottom,#ECFBFC 0%,rgba(236,251,252,.9) 42%,rgba(236,251,252,0) 64%)}}
+@media(min-width:720px){.pc-hero{min-height:calc(min(62svh,580px) - 28px)}.pc-hero::after{background-image:url("assets/ice.jpg");background-position:center 50%}.pc-hero::before{background:linear-gradient(to bottom,#ECFBFC 0%,rgba(236,251,252,.9) 42%,rgba(236,251,252,0) 64%)}}
 .pc .stack{display:grid;gap:10px;margin-top:20px}
 .pc section.box{padding:26px 20px;border:0;border-radius:28px;background:#fff;box-shadow:0 8px 24px rgba(14,40,44,.03)}
 .pc section.box h2{margin-top:10px;font-size:clamp(28px,6vw,40px)}
